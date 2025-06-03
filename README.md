@@ -1,6 +1,6 @@
 # Score matching with Missing/Marginal Samples
 
-This is the code for the paper Score Matching with Missing Data. The repository is organised as follows:
+This is the code for the paper Score Matching with Missing Data which has been accepted as a spotlight coference paper to ICML 2025 and can be found here: [https://arxiv.org/pdf/2506.00557](https://arxiv.org/pdf/2506.00557) . The repository is organised as follows:
 
 - `MSM`: Contains all the code to implement Marginal Score matching as well as any other methods we've discussed.
 - `HPC`: Contains all the code to run the experiments. Python code is in subfolders within this and bashscripts to run this python code can be found in the `bashscripts` folder.
